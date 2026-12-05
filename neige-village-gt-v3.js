@@ -102,8 +102,8 @@ const selectors = [
         ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 
         const count = Math.max(
-            55,
-            Math.min(125, Math.round(width * height / 2800))
+            160,
+            Math.min(250, Math.round(width * height / 1250))
         );
 
         while (flakes.length < count) {
