@@ -15,12 +15,13 @@
         return;
     }
 
-    const selectors = [
-        '#village_map',
-        '#village-map',
-        '.village_map',
-        '.village-map'
-    ];
+const selectors = [
+    '.visual.day',
+    '#village_map',
+    '#village-map',
+    '.village_map',
+    '.village-map'
+];
 
     let target = selectors
         .map(selector => document.querySelector(selector))
